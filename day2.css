@@ -1,0 +1,25 @@
+h1 {
+  color: red;
+}
+
+.title {
+  color: #00ff00;
+}
+#main {
+  color: rgb(150, 64, 231);
+}
+.para {
+  color: hsl(120, 100%, 50%);
+}
+.card {
+  background-color: aquamarine;
+  padding: 20px;
+}
+h1,
+h2,
+h3 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+div p {
+  font-size: 20px;
+}
